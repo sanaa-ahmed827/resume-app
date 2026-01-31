@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+  background: #e3f2fd; /* Light Blue Background */
+  color: #0c3c91;      /* Dark Blue Text */
+}
+
+h2 {
+  color: #1D4ED8;      /* Dark Blue Heading */
+  margin-top: 40px;
+  border-bottom: 2px solid #1D4ED8;
+  padding-bottom: 6px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #60a5fa; /* Light Blue border */
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+  border-color: #1D4ED8; /* Dark Blue focus */
+  outline: none;
+  box-shadow: 0 0 8px #1D4ED8aa;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+button {
+  background-color: #1D4ED8; /* Dark Blue */
+  color: white;
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  margin: 20px 0 50px;
+  display: block;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #2563EB; /* Slightly lighter blue */
+  box-shadow: 0 0 15px #2563EBaa;
+}
+
+
